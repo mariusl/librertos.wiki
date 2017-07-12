@@ -5,3 +5,5 @@ This work (libreRTOS) is not of my own doing but I found it to be the best no fu
 Here I will attempt ( for my own learning mostly ) to capture and explain the use of the RTOS. I will be using a SAMD21G18 for the first project.
 
 This wiki might not be complete or correct but it will reflect my own experience on how I managed to use the code.
+
+A lot of the help is written in the code files but it will be easier to read here on the wiki pages.
