@@ -56,7 +56,7 @@ Return: None
 void cycle(struct Timer_t* timer, void* param)
 {
     (void) param;
-
+    /* Do some things here */
 }
 
 void setup()
@@ -67,3 +67,22 @@ void setup()
 }
 ```
 
+Timers can be controlled by starting, stopping and resetting them.
+
+`Timer_start` - Reset the timer only if it is not running.
+```c
+Timer_start(&cycleTimer);
+```
+`Timer_stop` - The timer will not run again until it is started or reset.
+```c
+Timer_stop(&cycleTimer);
+```
+`Timer_reset` - For default and auto timers:
+ The timer run only after 'period' ticks have passed after now.
+
+ For one-shot timer:
+ The timer run as soon as the timer task is scheduled.
+
+```c
+Timer_reset(&cycleTimer);
+```
